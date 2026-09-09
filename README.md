@@ -1,4 +1,4 @@
-# 🦾 VLASH-Piper: VLA Fine-Tuning & Deployment for PIPER Arm
+# 🦾 VLASH-Piper: VLA Fine-Tuning & Deployment for PIPER Arm (Best Project Runner Up)
 
 [![Docs](https://img.shields.io/badge/Docs-Zensical-blue?logo=readthedocs)](https://alvin0523.github.io/vlash-piper/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green.svg)](LICENSE)

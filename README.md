@@ -64,7 +64,9 @@ vlash-piper/
 │       └── inference_timeline.png
 ├── media/                   # demo video & hardware photos
 │   ├── demo.mp4
-│   ├── view-1.jpg
+│   ├── episode_000033.mp4
+│   ├── view_1.jpg
+│   ├── view_2.jpg
 │   ├── view_3.jpg
 │   └── view_4.jpg
 ├── models/                  # model checkpoints (output_dir)

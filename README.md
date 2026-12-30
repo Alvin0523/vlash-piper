@@ -14,6 +14,15 @@
 
 > Fine-tune π0.5 on your AgileX PIPER robotic arm and deploy with real-time async inference — powered by [VLASH](https://github.com/mit-han-lab/vlash) and [LeRobot](https://github.com/huggingface/lerobot).
 
+**Result:** 20 trials per method on the real arm, with π0.5 running on a Jetson AGX Orin.
+
+| Method | Task success | Grasp success | Task time |
+|---|---|---|---|
+| **Asynchronous, delay-aware** | **65%** | **70%** | **52 s** |
+| Synchronous baseline | 5% | 20% | 153 s |
+
+Full details are in the [report](docs/report/report.pdf).
+
 [![Read the Docs](https://img.shields.io/badge/📖%20Read%20the%20Docs-Operation%20Guide%20%26%20Reference-blue?style=for-the-badge)](https://alvin0523.github.io/vlash-piper/)
 
 ---

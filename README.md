@@ -173,3 +173,9 @@ If this workspace is useful to you, please cite the underlying frameworks:
 | Wong Wei Ming | [@Alvin0523](https://github.com/Alvin0523) |
 | Shao Ying Zhan | [@frieddeli](https://github.com/frieddeli) |
 | Chen Yusen | [@HappyEthan](https://github.com/HappyEthan) |
+
+---
+
+## 📄 License
+
+This repository is released under the [Apache License 2.0](LICENSE). The `vlash/` and `lerobot_piper/` submodules keep their own licenses.
